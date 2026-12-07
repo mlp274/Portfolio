@@ -5,11 +5,8 @@ description: Thermodynamics course project.
 technologies:
 featured: false   # change to true to always show this project on your home page
 image: /assets/images/thermo-cycle-diagram.jpg
-imagealt: Line-art CAD drawing of a vintage tabletop radio, with four vacuum tubes and a tuning coil mounted above the dial and speaker grilles
+imagealt: Diagram for thermodynamic cycle.
 ---
-
-
-
 
 
 For a class, we were asked to redesign an automobile ait-conditioning system using R-1234yf instead of R-134a. The redesign system is required to have the same evaporator cooling capacity, 6.50kW, while operating at the same evaporator and condenser saturation temperatures, 5℃ and 50℃.  
